@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Coil Cove</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Snake Arrow</title>
 
 <style>
 *{box-sizing:border-box;touch-action:none;user-select:none;-webkit-tap-highlight-color:transparent}
@@ -47,9 +47,10 @@ nav button[aria-pressed=false]{background:#264443}
 #veil.won{place-content:center;padding:0;background:none}
 .won h2{display:block;color:#174b46;background:#fff8e7;padding:6px;border-radius:12px}
 @media(orientation:landscape) and (max-height:450px){footer{margin-top:0}nav{gap:3px}nav button,nav button:last-child{font-size:11px;padding:4px}}
+aside{container-type:inline-size}h1{white-space:nowrap;font-size:min(11.5cqw,clamp(29px,5vh,48px))}
 </style>
-<canvas id=flora></canvas><div id=loading>Loading Coil Cove…</div>
-<main hidden><aside><h1>Coil <em>Cove</em></h1><header><span id=level></span><progress aria-label="Snakes freed"></progress><span id=hp></span></header></aside>
+<canvas id=flora></canvas><div id=loading>Loading Snake Arrow…</div>
+<main hidden><aside><h1>Snake <em>Arrow</em></h1><header><span id=level></span><progress aria-label="Snakes freed"></progress><span id=hp></span></header></aside>
 <section><canvas id=board aria-label="Snake puzzle"></canvas><div id=veil hidden><h2></h2><button id=next></button></div></section>
 <footer><span id=msg aria-live=polite></span><div><button id=retry>↻ Restart</button><button id=hint>✦ Hint</button></div><nav><button id=music>Music on</button><button id=effects>Effects on</button></nav></footer></main>
 <script>
